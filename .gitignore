@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+.env
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs / Editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Android / iOS builds (si luego agregas carpetas nativas)
+android/app/build/
+ios/build/
+
+# Cache
+.expo-shared/
